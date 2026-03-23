@@ -100,11 +100,11 @@ alias weather="curl wttr.in"
 alias tb="nc termbin.com 9999"
 alias tlmgr='/usr/share/texmf-dist/scripts/texlive/tlmgr.pl --usermode'
 alias vpn_aws='sudo openvpn /etc/openvpn/client/client.conf'
-alias docked="sh ~/.screenlayout/dock-minimal.sh && feh --bg-scale /home/taimur/Downloads/wallpapers/pink-floyd-gruvbox.jpg"
-alias docked2="sh ~/.screenlayout/docked.sh && feh --bg-scale /home/taimur/Downloads/wallpapers/pink-floyd-gruvbox.jpg"
-alias undocked= "sh ~/.screenlayout/regular.sh" # && feh --bg-scale /home/taimur/Downloads/wallpapers/pink-floyd-gruvbox.jpg"
-alias workdock="sh ~/.screenlayout/work4k.sh && feh --bg-scale /home/taimur/Downloads/wallpapers/pink-floyd-gruvbox.jpg && polybar secondscreen & disown" 
-alias workstop="sh ~/.screenlayout/workstop.sh && feh --bg-scale /home/taimur/Downloads/wallpapers/pink-floyd-gruvbox.jpg && polybar secondscreen & disown"
+alias docked="sh ~/.screenlayout/dock-minimal.sh && feh --bg-scale ~/dev/dotfiles/wallpapers/pink-floyd-gruvbox.jpg"
+alias docked2="sh ~/.screenlayout/docked.sh && feh --bg-scale ~/dev/dotfiles/wallpapers/pink-floyd-gruvbox.jpg"
+alias undocked= "sh ~/.screenlayout/regular.sh" # && feh --bg-scale ~/dev/dotfiles/wallpapers/pink-floyd-gruvbox.jpg"
+alias workdock="sh ~/.screenlayout/work4k.sh && feh --bg-scale ~/dev/dotfiles/wallpapers/pink-floyd-gruvbox.jpg && polybar secondscreen & disown" 
+alias workstop="sh ~/.screenlayout/workstop.sh && feh --bg-scale ~/dev/dotfiles/wallpapers/pink-floyd-gruvbox.jpg && polybar secondscreen & disown"
 alias openclaw_tunnel="ssh -N -L 18789:127.0.0.1:18789 cloud" 
 
 alias ssh="kitty +kitten ssh"

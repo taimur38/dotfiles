@@ -1,0 +1,9 @@
+[user]
+	email = taimur38@gmail.com
+	name = Taimur Shah
+[credential]
+	helper = cache
+[http]
+	postBuffer = 524288000
+[ssh]
+	postBuffer = 524288000

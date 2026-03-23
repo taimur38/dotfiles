@@ -1,0 +1,16 @@
+configuration {
+    modi: "drun,window,run";
+    font: "Consolas 18";
+    show-icons: true;
+    max-history-size: 20;
+    icon-theme: "Papirus";
+    terminal: "kitty";
+
+    display-drun: "";
+    display-window: "";
+    display-run: "";
+
+    drun-match-fields: "name";
+}
+
+@theme "gruvbox"
